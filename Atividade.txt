@@ -1,0 +1,59 @@
+1. Qual comando é mais usado para exibir mensagens ou testar valores no console do navegador?
+A) print()
+B) console.log()
+C) echo()
+D) escreva()
+
+2. Qual palavra-chave cria uma variável cujo valor pode ser alterado depois?
+A) const
+B) fixed
+C) let
+D) final
+
+3. Qual palavra-chave cria uma constante (um valor que não pode ser alterado)?
+A) var
+B) let
+C) const
+D) static
+
+4. Como escrevemos um texto (String) corretamente em JavaScript?
+A) Entre aspas, como "Olá mundo" ou 'Olá mundo'
+B) Entre colchetes, como [Olá mundo]
+C) Entre parênteses, como (Olá mundo)
+D) Sem nenhum símbolo ao redor, como Olá mundo
+
+5. Qual é o tipo de dado de um valor que só pode ser true (verdadeiro) ou false (falso)?
+A) Number
+B) String
+C) Boolean
+D) Undefined
+
+6. Qual símbolo é usado para atribuir um valor a uma variável (ex: guardar o número 10 dentro de idade)?
+A) ==
+B) =
+C) ===
+D) :
+
+7. Qual será o resultado da operação "5" + "5" em JavaScript?
+A) 10
+B) "10"
+C) "55"
+D) Erro
+
+8. Qual símbolo representa o operador lógico "E" (usado quando duas condições precisam ser verdadeiras ao mesmo tempo)?
+A) ||
+B) &&
+C) !=
+D) ??
+
+9. O que acontece quando declaramos uma variável sem atribuir nenhum valor a ela (ex: let nome;)?
+A) O código dá erro e não executa
+B) O valor dela fica como 0
+C) O valor dela fica como undefined (indefinido)
+D) O valor dela fica como false
+
+10. Qual estrutura é usada para tomar decisões no código (ex: "se a idade for maior que 18, faça isso")?
+A) if / else
+B) function
+C) console.log
+D) return
